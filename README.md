@@ -30,7 +30,7 @@ python gen_test.py
 ```
 
 ### 2. Запуск основного бенчмарка
-Скопируйте `inlet.in` в папку `build/Release` (или `build/Debug`) рядом с исполняемым файлом `list_tool` и запустите его.
+Скопируйте `inlet.in` в папку `build` рядом с исполняемым файлом `list_tool` и запустите его.
 ```bash
 ./list_tool
 ```
